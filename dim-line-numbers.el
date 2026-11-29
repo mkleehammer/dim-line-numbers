@@ -3,6 +3,7 @@
 ;; Copyright (C) 2023-2026 Michael Kleehammer
 
 ;; Author: Michael Kleehammer <michael@kleehammer.com>
+;; Assisted-by: Claude:claude-opus-5-5
 ;; Maintainer: Michael Kleehammer <michael@kleehammer.com>
 ;; URL: https://github.com/mkleehammer/dim-line-numbers
 ;; Version: 0.1.0
