@@ -33,17 +33,8 @@ more contrast.
 
 Requires Emacs 27.1 or later, and line numbers from `display-line-numbers-mode`.
 
-Until it is on MELPA, install it from GitHub, with `M-x package-vc-install` on Emacs 29 and
-later, or with `use-package` on Emacs 30 and later:
-
-```elisp
-(use-package dim-line-numbers
-  :vc (:url "https://github.com/mkleehammer/dim-line-numbers")
-  :config
-  (dim-line-numbers-mode 1))
-```
-
-Once it is on MELPA:
+It is on [MELPA].  With MELPA in your `package-archives`, install it with
+`M-x package-install RET dim-line-numbers`, or with `use-package`:
 
 ```elisp
 (use-package dim-line-numbers
@@ -51,6 +42,8 @@ Once it is on MELPA:
   :config
   (dim-line-numbers-mode 1))
 ```
+
+[MELPA]: https://melpa.org/#/dim-line-numbers
 
 ## Faces
 
